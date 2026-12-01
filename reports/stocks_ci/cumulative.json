@@ -6731,7 +6731,40 @@
           "breakeven_done": false
         }
       },
-      "open": {}
+      "open": {
+        "TSLA:2026-11-30:power_tower": {
+          "symbol": "TSLA",
+          "session": "2026-11-30",
+          "side": "long",
+          "signal_type": "power_tower",
+          "signal_time": "2026-11-30T09:55:00-05:00",
+          "entry_time": "2026-11-30T09:55:00-05:00",
+          "exit_time": null,
+          "entry_price": 405.87615900000003,
+          "exit_price": null,
+          "stop_price": 405.87615900000003,
+          "target_price": 416.805,
+          "quantity": 0.3350107137051696,
+          "pnl": null,
+          "r_multiple": null,
+          "exit_reason": null,
+          "atr_fraction": 0.6111603001100727,
+          "status": "open",
+          "leverage": 4.0,
+          "margin": 33.99321542562573,
+          "liquidation_price": 304.40711925000005,
+          "notional": 135.9728617025029,
+          "fees": null,
+          "gross_pnl": null,
+          "atr": 16.206877308974576,
+          "initial_stop": 399.9062006727564,
+          "trail_extreme": 415.48,
+          "breakeven_done": true,
+          "current_price": 413.46,
+          "unrealized_pnl": 2.5406679860365102,
+          "unrealized_r": 0.0
+        }
+      }
     },
     "on": {
       "trades": {
@@ -7233,5 +7266,5 @@
     }
   },
   "starting_capital": 100.0,
-  "updated": "2026-11-28T03:33:59"
+  "updated": "2026-12-01T03:27:54"
 }
