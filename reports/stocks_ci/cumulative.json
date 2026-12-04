@@ -6874,6 +6874,35 @@
           "initial_stop": 151.96224650724398,
           "trail_extreme": 147.495,
           "breakeven_done": false
+        },
+        "GLD:2026-12-04:john_wick": {
+          "symbol": "GLD",
+          "session": "2026-12-04",
+          "side": "short",
+          "signal_type": "john_wick",
+          "signal_time": "2026-12-04T09:45:00-05:00",
+          "entry_time": "2026-12-04T10:00:00-05:00",
+          "exit_time": "2026-12-04T10:23:00-05:00",
+          "entry_price": 340.916803,
+          "exit_price": 340.498086,
+          "stop_price": 343.45405281967106,
+          "target_price": 340.43,
+          "quantity": 0.7882550565159954,
+          "pnl": 0.33005579249921996,
+          "r_multiple": 0.16502789624960998,
+          "exit_reason": "target",
+          "atr_fraction": 0.26273103295145817,
+          "status": "closed",
+          "leverage": 4.0,
+          "margin": 67.18234845400437,
+          "liquidation_price": 426.14600375000003,
+          "notional": 268.7293938160175,
+          "fees": 0.0,
+          "gross_pnl": 0.33005579249921996,
+          "atr": 6.8130512786844575,
+          "initial_stop": 343.45405281967106,
+          "trail_extreme": 340.22,
+          "breakeven_done": false
         }
       },
       "open": {}
@@ -7378,5 +7407,5 @@
     }
   },
   "starting_capital": 100.0,
-  "updated": "2026-12-04T08:46:28"
+  "updated": "2026-12-04T21:19:18"
 }
