@@ -6903,6 +6903,35 @@
           "initial_stop": 343.45405281967106,
           "trail_extreme": 340.22,
           "breakeven_done": false
+        },
+        "AAPL:2026-12-07:john_wick": {
+          "symbol": "AAPL",
+          "session": "2026-12-07",
+          "side": "short",
+          "signal_type": "john_wick",
+          "signal_time": "2026-12-07T09:40:00-05:00",
+          "entry_time": "2026-12-07T09:45:00-05:00",
+          "exit_time": "2026-12-07T10:49:00-05:00",
+          "entry_price": 350.599866,
+          "exit_price": 347.559498,
+          "stop_price": 353.8119322827252,
+          "target_price": 347.49,
+          "quantity": 0.6226521571974424,
+          "pnl": 1.893091693874074,
+          "r_multiple": 0.946545846937037,
+          "exit_reason": "target",
+          "atr_fraction": 0.750383029326358,
+          "status": "closed",
+          "leverage": 4.0,
+          "margin": 54.57544071950856,
+          "liquidation_price": 438.2498325,
+          "notional": 218.30176287803425,
+          "fees": 0.0,
+          "gross_pnl": 1.893091693874074,
+          "atr": 6.143529130900725,
+          "initial_stop": 353.8119322827252,
+          "trail_extreme": 347.48,
+          "breakeven_done": false
         }
       },
       "open": {}
@@ -7407,5 +7436,5 @@
     }
   },
   "starting_capital": 100.0,
-  "updated": "2026-12-05T02:57:21"
+  "updated": "2026-12-08T02:44:34"
 }
