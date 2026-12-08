@@ -6932,6 +6932,35 @@
           "initial_stop": 353.8119322827252,
           "trail_extreme": 347.48,
           "breakeven_done": false
+        },
+        "QQQ:2026-12-08:john_wick": {
+          "symbol": "QQQ",
+          "session": "2026-12-08",
+          "side": "short",
+          "signal_type": "john_wick",
+          "signal_time": "2026-12-08T09:50:00-05:00",
+          "entry_time": "2026-12-08T09:55:00-05:00",
+          "exit_time": "2026-12-08T10:40:00-05:00",
+          "entry_price": 650.8598020000001,
+          "exit_price": 645.869148,
+          "stop_price": 658.4194343227588,
+          "target_price": 645.74,
+          "quantity": 0.26456313146062443,
+          "pnl": 1.320343050276508,
+          "r_multiple": 0.660171525138254,
+          "exit_reason": "target",
+          "atr_fraction": 0.170977888645212,
+          "status": "closed",
+          "leverage": 4.0,
+          "margin": 43.0483768397405,
+          "liquidation_price": 813.5747525,
+          "notional": 172.193507358962,
+          "fees": 0.0,
+          "gross_pnl": 1.320343050276508,
+          "atr": 24.21365729103546,
+          "initial_stop": 658.4194343227588,
+          "trail_extreme": 645.73,
+          "breakeven_done": false
         }
       },
       "open": {}
@@ -7436,5 +7465,5 @@
     }
   },
   "starting_capital": 100.0,
-  "updated": "2026-12-08T02:44:34"
+  "updated": "2026-12-08T23:53:14"
 }
