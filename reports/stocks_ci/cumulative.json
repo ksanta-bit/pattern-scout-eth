@@ -7367,9 +7367,7 @@
           "initial_stop": 337.9723114960814,
           "trail_extreme": 335.83,
           "breakeven_done": false
-        }
-      },
-      "open": {
+        },
         "TSLA:2026-12-17:john_wick": {
           "symbol": "TSLA",
           "session": "2026-12-17",
@@ -7377,32 +7375,59 @@
           "signal_type": "john_wick",
           "signal_time": "2026-12-17T10:20:00-05:00",
           "entry_time": "2026-12-17T10:25:00-05:00",
-          "exit_time": null,
+          "exit_time": "2026-12-17T16:00:00+00:00",
           "entry_price": 377.979389,
-          "exit_price": null,
+          "exit_price": 375.53,
           "stop_price": 382.00800107748756,
           "target_price": 371.52,
           "quantity": 0.49644889146222027,
-          "pnl": null,
-          "r_multiple": null,
-          "exit_reason": null,
+          "pnl": 1.2159964538097827,
+          "r_multiple": 0.6079982269048914,
+          "exit_reason": "session_close",
           "atr_fraction": 0.3859316545432296,
-          "status": "open",
+          "status": "closed",
           "leverage": 4.0,
           "margin": 46.911862166154336,
           "liquidation_price": 472.47423625000005,
           "notional": 187.64744866461734,
-          "fees": null,
-          "gross_pnl": null,
+          "fees": 0.0,
+          "gross_pnl": 1.2159964538097827,
           "atr": 11.63418430995032,
           "initial_stop": 382.00800107748756,
           "trail_extreme": 374.975,
-          "breakeven_done": false,
-          "current_price": 376.62,
-          "unrealized_pnl": 0.6748671621159468,
-          "unrealized_r": 0.3374335810579734
+          "breakeven_done": false
+        },
+        "SPY:2026-12-17:john_wick": {
+          "symbol": "SPY",
+          "session": "2026-12-17",
+          "side": "short",
+          "signal_type": "john_wick",
+          "signal_time": "2026-12-17T10:25:00-05:00",
+          "entry_time": "2026-12-17T10:30:00-05:00",
+          "exit_time": "2026-12-17T11:35:00-05:00",
+          "entry_price": 711.367698,
+          "exit_price": 715.2882532049556,
+          "stop_price": 715.1452241601236,
+          "target_price": 704.89,
+          "quantity": 0.5294470283521698,
+          "pnl": -2.075726302754362,
+          "r_multiple": -1.037863151377181,
+          "exit_reason": "stop",
+          "atr_fraction": 0.3979810730250502,
+          "status": "closed",
+          "leverage": 4.0,
+          "margin": 94.15787844295595,
+          "liquidation_price": 889.2096225,
+          "notional": 376.6315137718238,
+          "fees": 0.0,
+          "gross_pnl": -2.075726302754362,
+          "atr": 9.636136640494582,
+          "initial_stop": 715.1452241601236,
+          "trail_extreme": 711.12,
+          "breakeven_done": false
         }
-      }
+      },
+      "open": {}
     },
     "on": {
       "trades": {
@@ -7933,5 +7958,5 @@
     }
   },
   "starting_capital": 100.0,
-  "updated": "2026-12-17T18:10:56"
+  "updated": "2026-12-17T22:01:29"
 }
