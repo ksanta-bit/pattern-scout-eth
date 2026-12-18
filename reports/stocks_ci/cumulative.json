@@ -7425,6 +7425,35 @@
           "initial_stop": 715.1452241601236,
           "trail_extreme": 711.12,
           "breakeven_done": false
+        },
+        "NVDA:2026-12-18:power_tower": {
+          "symbol": "NVDA",
+          "session": "2026-12-18",
+          "side": "long",
+          "signal_type": "power_tower",
+          "signal_time": "2026-12-18T09:50:00-05:00",
+          "entry_time": "2026-12-18T09:50:00-05:00",
+          "exit_time": "2026-12-18T11:10:00-05:00",
+          "entry_price": 135.94968450000002,
+          "exit_price": 137.4725,
+          "stop_price": 133.41519606793622,
+          "target_price": 137.5,
+          "quantity": 0.7891138798260089,
+          "pnl": 1.201674847464167,
+          "r_multiple": 0.6008374237320835,
+          "exit_reason": "target",
+          "atr_fraction": 0.2936974531709235,
+          "status": "closed",
+          "leverage": 4.0,
+          "margin": 26.81994574922921,
+          "liquidation_price": 101.96226337500002,
+          "notional": 107.27978299691684,
+          "fees": 0.0,
+          "gross_pnl": 1.201674847464167,
+          "atr": 7.388555728255191,
+          "initial_stop": 133.41519606793622,
+          "trail_extreme": 137.52,
+          "breakeven_done": false
         }
       },
       "open": {}
@@ -7958,5 +7987,5 @@
     }
   },
   "starting_capital": 100.0,
-  "updated": "2026-12-17T22:01:29"
+  "updated": "2026-12-18T17:58:02"
 }
