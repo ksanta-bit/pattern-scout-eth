@@ -1,20 +1,20 @@
 {
   "starting_capital": 100.0,
   "created": "2026-08-27T12:17:55+00:00",
-  "updated": "2026-12-19T19:45:04+00:00",
+  "updated": "2026-12-19T22:56:54+00:00",
   "sleeves": {
     "BTCUSDT": {
       "equity": 44.20043033426164,
       "position": null,
       "last_acted": "2026-12-18",
-      "last_close": 47049.13,
+      "last_close": 47180.17,
       "bull": false
     },
     "ETHUSDT": {
       "equity": 51.07636290662428,
       "position": null,
       "last_acted": "2026-12-18",
-      "last_close": 1549.2,
+      "last_close": 1562.01,
       "bull": false
     }
   },
