@@ -7454,9 +7454,71 @@
           "initial_stop": 133.41519606793622,
           "trail_extreme": 137.52,
           "breakeven_done": false
+        },
+        "QQQ:2026-12-21:john_wick": {
+          "symbol": "QQQ",
+          "session": "2026-12-21",
+          "side": "long",
+          "signal_type": "john_wick",
+          "signal_time": "2026-12-21T10:25:00-05:00",
+          "entry_time": "2026-12-21T10:30:00-05:00",
+          "exit_time": "2026-12-21T16:00:00-05:00",
+          "entry_price": 675.054984,
+          "exit_price": 678.0,
+          "stop_price": 670.6066210193868,
+          "target_price": 681.47,
+          "quantity": 0.44960359770917585,
+          "pnl": 1.3240897889110905,
+          "r_multiple": 0.6620448944555453,
+          "exit_reason": "session_close",
+          "atr_fraction": 0.3925319155992552,
+          "status": "closed",
+          "leverage": 4.0,
+          "margin": 75.87678736447754,
+          "liquidation_price": 506.291238,
+          "notional": 303.50714945791015,
+          "fees": 0.0,
+          "gross_pnl": 1.3240897889110905,
+          "atr": 12.865195922452656,
+          "initial_stop": 670.6066210193868,
+          "trail_extreme": 678.58,
+          "breakeven_done": false
         }
       },
-      "open": {}
+      "open": {
+        "AAPL:2026-12-21:power_tower": {
+          "symbol": "AAPL",
+          "session": "2026-12-21",
+          "side": "short",
+          "signal_type": "power_tower",
+          "signal_time": "2026-12-21T09:45:00-05:00",
+          "entry_time": "2026-12-21T09:45:00-05:00",
+          "exit_time": null,
+          "entry_price": 340.58436950000004,
+          "exit_price": null,
+          "stop_price": 342.95048951856893,
+          "target_price": 336.335,
+          "quantity": 0.8452656603656419,
+          "pnl": null,
+          "r_multiple": null,
+          "exit_reason": null,
+          "atr_fraction": 0.939268959067657,
+          "status": "open",
+          "leverage": 4.0,
+          "margin": 71.97106799890832,
+          "liquidation_price": 425.73046187500006,
+          "notional": 287.8842719956333,
+          "fees": null,
+          "gross_pnl": null,
+          "atr": 5.419108074275657,
+          "initial_stop": 342.95048951856893,
+          "trail_extreme": 338.84,
+          "breakeven_done": false,
+          "current_price": 341.92,
+          "unrealized_pnl": -1.128962596586975,
+          "unrealized_r": -0.5644812982934876
+        }
+      }
     },
     "on": {
       "trades": {
@@ -7981,11 +8043,40 @@
           "initial_stop": 341.18268021365725,
           "trail_extreme": 344.63,
           "breakeven_done": false
+        },
+        "QQQ:2026-12-21:john_wick": {
+          "symbol": "QQQ",
+          "session": "2026-12-21",
+          "side": "long",
+          "signal_type": "john_wick",
+          "signal_time": "2026-12-21T10:25:00-05:00",
+          "entry_time": "2026-12-21T10:30:00-05:00",
+          "exit_time": "2026-12-21T16:00:00-05:00",
+          "entry_price": 675.054984,
+          "exit_price": 678.0,
+          "stop_price": 670.6066210193868,
+          "target_price": 681.47,
+          "quantity": 0.44960359770917585,
+          "pnl": 1.3240897889110905,
+          "r_multiple": 0.6620448944555453,
+          "exit_reason": "session_close",
+          "atr_fraction": 0.3925319155992552,
+          "status": "closed",
+          "leverage": 4.0,
+          "margin": 75.87678736447754,
+          "liquidation_price": 506.291238,
+          "notional": 303.50714945791015,
+          "fees": 0.0,
+          "gross_pnl": 1.3240897889110905,
+          "atr": 12.865195922452656,
+          "initial_stop": 670.6066210193868,
+          "trail_extreme": 678.58,
+          "breakeven_done": false
         }
       },
       "open": {}
     }
   },
   "starting_capital": 100.0,
-  "updated": "2026-12-19T00:53:34"
+  "updated": "2026-12-21T21:25:12"
 }
