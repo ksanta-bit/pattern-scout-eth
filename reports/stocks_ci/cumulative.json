@@ -7599,9 +7599,7 @@
           "initial_stop": 332.10934362587005,
           "trail_extreme": 328.84,
           "breakeven_done": false
-        }
-      },
-      "open": {
+        },
         "SPY:2026-12-22:power_tower": {
           "symbol": "SPY",
           "session": "2026-12-22",
@@ -7609,32 +7607,30 @@
           "signal_type": "power_tower",
           "signal_time": "2026-12-22T09:50:00-05:00",
           "entry_time": "2026-12-22T09:50:00-05:00",
-          "exit_time": null,
+          "exit_time": "2026-12-22T16:00:00+00:00",
           "entry_price": 727.785528,
-          "exit_price": null,
+          "exit_price": 727.52,
           "stop_price": 724.171091322518,
           "target_price": 728.86,
           "quantity": 0.5496124676994126,
-          "pnl": null,
-          "r_multiple": null,
-          "exit_reason": null,
+          "pnl": -0.14593749932329927,
+          "r_multiple": -0.07346317661456406,
+          "exit_reason": "session_close",
           "atr_fraction": 0.20552995808196425,
-          "status": "open",
+          "status": "closed",
           "leverage": 4.0,
           "margin": 99.99999999999999,
           "liquidation_price": 545.839146,
           "notional": 399.99999999999994,
-          "fees": null,
-          "gross_pnl": null,
+          "fees": 0.0,
+          "gross_pnl": -0.14593749932329927,
           "atr": 8.782174709928366,
           "initial_stop": 724.171091322518,
           "trail_extreme": 728.76,
-          "breakeven_done": false,
-          "current_price": 727.59,
-          "unrealized_pnl": -0.1074646265843129,
-          "unrealized_r": -0.0540963966025773
+          "breakeven_done": false
         }
-      }
+      },
+      "open": {}
     },
     "on": {
       "trades": {
@@ -8194,5 +8190,5 @@
     }
   },
   "starting_capital": 100.0,
-  "updated": "2026-12-22T19:47:07"
+  "updated": "2026-12-22T23:59:09"
 }
