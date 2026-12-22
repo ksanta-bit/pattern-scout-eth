@@ -7483,9 +7483,7 @@
           "initial_stop": 670.6066210193868,
           "trail_extreme": 678.58,
           "breakeven_done": false
-        }
-      },
-      "open": {
+        },
         "AAPL:2026-12-21:power_tower": {
           "symbol": "AAPL",
           "session": "2026-12-21",
@@ -7493,32 +7491,30 @@
           "signal_type": "power_tower",
           "signal_time": "2026-12-21T09:45:00-05:00",
           "entry_time": "2026-12-21T09:45:00-05:00",
-          "exit_time": null,
+          "exit_time": "2026-12-21T16:00:00+00:00",
           "entry_price": 340.58436950000004,
-          "exit_price": null,
+          "exit_price": 341.51,
           "stop_price": 342.95048951856893,
           "target_price": 336.335,
           "quantity": 0.8452656603656419,
-          "pnl": null,
-          "r_multiple": null,
-          "exit_reason": null,
+          "pnl": -0.7824036758370406,
+          "r_multiple": -0.39120183791852037,
+          "exit_reason": "session_close",
           "atr_fraction": 0.939268959067657,
-          "status": "open",
+          "status": "closed",
           "leverage": 4.0,
           "margin": 71.97106799890832,
           "liquidation_price": 425.73046187500006,
           "notional": 287.8842719956333,
-          "fees": null,
-          "gross_pnl": null,
+          "fees": 0.0,
+          "gross_pnl": -0.7824036758370406,
           "atr": 5.419108074275657,
           "initial_stop": 342.95048951856893,
           "trail_extreme": 338.84,
-          "breakeven_done": false,
-          "current_price": 341.92,
-          "unrealized_pnl": -1.128962596586975,
-          "unrealized_r": -0.5644812982934876
+          "breakeven_done": false
         }
-      }
+      },
+      "open": {}
     },
     "on": {
       "trades": {
@@ -8078,5 +8074,5 @@
     }
   },
   "starting_capital": 100.0,
-  "updated": "2026-12-21T21:25:12"
+  "updated": "2026-12-22T02:47:15"
 }
