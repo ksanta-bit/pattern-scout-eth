@@ -1,12 +1,12 @@
 {
-  "total_trades":263,
-  "wins":121,
-  "losses":142,
-  "win_rate":0.4600760456,
-  "total_pnl":-84.8779565988,
-  "avg_r":-0.0010434735,
-  "profit_factor":0.5997726118,
+  "total_trades":266,
+  "wins":123,
+  "losses":143,
+  "win_rate":0.462406015,
+  "total_pnl":-84.4982606331,
+  "avg_r":-0.004501737,
+  "profit_factor":0.6053269791,
   "starting_capital":100.0,
-  "ending_equity":15.1220434012,
-  "open_positions":0
+  "ending_equity":15.5017393669,
+  "open_positions":2
 }
