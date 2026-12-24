@@ -7804,7 +7804,72 @@
           "breakeven_done": false
         }
       },
-      "open": {}
+      "open": {
+        "QQQ:2026-12-24:john_wick": {
+          "symbol": "QQQ",
+          "session": "2026-12-24",
+          "side": "short",
+          "signal_type": "john_wick",
+          "signal_time": "2026-12-24T10:25:00-05:00",
+          "entry_time": "2026-12-24T10:30:00-05:00",
+          "exit_time": null,
+          "entry_price": 682.233526,
+          "exit_price": null,
+          "stop_price": 686.0746932220728,
+          "target_price": 678.8,
+          "quantity": 0.5206750668149052,
+          "pnl": null,
+          "r_multiple": null,
+          "exit_reason": null,
+          "atr_fraction": 0.2963771252082734,
+          "status": "open",
+          "leverage": 4.0,
+          "margin": 88.80549668335458,
+          "liquidation_price": 852.7919075,
+          "notional": 355.2219867334183,
+          "fees": null,
+          "gross_pnl": null,
+          "atr": 11.573092888291214,
+          "initial_stop": 686.0746932220728,
+          "trail_extreme": 679.42,
+          "breakeven_done": false,
+          "current_price": 679.83,
+          "unrealized_pnl": 1.2514560606413319,
+          "unrealized_r": 0.6257280303206659
+        },
+        "NVDA:2026-12-24:power_tower": {
+          "symbol": "NVDA",
+          "session": "2026-12-24",
+          "side": "short",
+          "signal_type": "power_tower",
+          "signal_time": "2026-12-24T09:50:00-05:00",
+          "entry_time": "2026-12-24T09:50:00-05:00",
+          "exit_time": null,
+          "entry_price": 142.651464,
+          "exit_price": null,
+          "stop_price": 144.78047860182542,
+          "target_price": 139.9,
+          "quantity": 0.9394017299295174,
+          "pnl": null,
+          "r_multiple": null,
+          "exit_reason": null,
+          "atr_fraction": 0.4474694264655914,
+          "status": "open",
+          "leverage": 4.0,
+          "margin": 33.50175801464457,
+          "liquidation_price": 178.31433,
+          "notional": 134.0070320585783,
+          "fees": null,
+          "gross_pnl": null,
+          "atr": 5.475234407301755,
+          "initial_stop": 144.78047860182542,
+          "trail_extreme": 140.86,
+          "breakeven_done": false,
+          "current_price": 141.06,
+          "unrealized_pnl": 1.4950240347205515,
+          "unrealized_r": 0.7475120173602757
+        }
+      }
     },
     "on": {
       "trades": {
@@ -8364,5 +8429,5 @@
     }
   },
   "starting_capital": 100.0,
-  "updated": "2026-12-23T23:48:37"
+  "updated": "2026-12-24T19:21:19"
 }
